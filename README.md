@@ -1,10 +1,12 @@
 # LA28 Olympic Venue Geospatial Surface Temperature Analysis
 
-![Photo: Frederic J. Brow / AFP via Getty Images](images/heat.webp)
+![Photo: Frederic J. Brown / AFP via Getty Images](images/heat.webp)
 
 ## About
 
 This project examines how surface temperatures around LA28 Olympic venues compare to the Los Angeles urban area as a whole on a clear summer day, using Landsat thermal imagery from August 21st, 2026.
+
+Highlights of this Analysis:
 
 - Searched the Microsoft Planetary Computer STAC catalog for Landsat Collection 2 Level-2 scenes over the LA urban area, and selected a relevant scene
 - Accessed the thermal band (`lwir11`) as an `xarray.DataArray`, applied the scale and offset from the STAC metadata to convert raw values to degrees Celsius, and clipped the raster to the LA urban area boundary
@@ -15,14 +17,16 @@ This project examines how surface temperatures around LA28 Olympic venues compar
 
 ```
 LA28-HeatAnalysis
-├── Analysis.ipynb
+├── LA28_Spatial_Heat_Analysis.ipynb
 ├── README.md
 ├── data/
 │   ├── la28-facilities.csv
 │   └── tl_2026_us_uac20/
 └── images/
-    └── equation.png
+    └── heat.webp
 ```
+
+The `data/` folder is not included in this repository because it is listed in `.gitignore`.
 
 ## Data
 
@@ -34,12 +38,10 @@ LA28-HeatAnalysis
 
 ## References
 
-Microsoft Planetary Computer. (2026). *Landsat Collection 2 Level-2* [Data set]. https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2
+Microsoft Planetary Computer. (2026). *Landsat Collection 2 Level-2* [Data set]. https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2. Accessed December 5, 2026.
 
-U.S. Geological Survey. (2026). *Landsat Collection 2 Level-2 science products* [Data set]. https://www.usgs.gov/landsat-missions/landsat-collection-2-level-2-science-products
+U.S. Geological Survey. (2026). *Landsat Collection 2 Level-2 science products* [Data set]. https://www.usgs.gov/landsat-missions/landsat-collection-2-level-2-science-products. Accessed December 5, 2026.
 
-U.S. Census Bureau. (2026). *TIGER/Line shapefiles: Urban areas* [Data set]. https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html
+U.S. Census Bureau. (2026). *TIGER/Line shapefiles: Urban areas* [Data set]. https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html. Accessed December 6, 2026.
 
-Bren School of Environmental Science & Management. (2026). *EDS 220: Working with environmental datasets* [Course materials]. University of California, Santa Barbara. https://meds-eds-220.github.io/MEDS-eds-220-course
-
-All data accessed December 6, 2026.
+Bren School of Environmental Science & Management. (2026). *EDS 220: Working with environmental datasets* [Course materials]. University of California, Santa Barbara. https://meds-eds-220.github.io/MEDS-eds-220-course. Accessed December 5, 2026.
