@@ -1,7 +1,7 @@
 # LA28 Olympic Venue Geospatial Surface Temperature Analysis
 
 ![Photo: Frederic J. Brown / AFP via Getty Images](images/heat.webp)
-
+*Photo: Frederic J. Brown / AFP via Getty Images*
 ## About
 
 This project examines how surface temperatures around LA28 Olympic venues compare to the Los Angeles urban area as a whole on a clear summer day, using Landsat thermal imagery from August 21st, 2026.
